@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-display: var(--font-display), "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-body), "Work Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-mono), "Space Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+  }
+}
+
+.bg-exam-grid {
+  background-color: #f4f7fb;
+  background-image:
+    linear-gradient(to right, rgba(23, 37, 84, 0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(23, 37, 84, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+.bg-exam-grid-dark {
+  background-color: #172554;
+  background-image:
+    linear-gradient(to right, rgba(190, 242, 100, 0.08) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(190, 242, 100, 0.08) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
